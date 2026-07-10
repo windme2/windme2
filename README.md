@@ -1,39 +1,44 @@
-👋 Hi, I’m @windme2
-Welcome to my GitHub profile! 🌟
+# 👋 Hi, I’m Intouch Charoenphon
+### Full Stack Developer | DevOps Engineer 🚀
 
-🔍 About Me
-👀 I’m passionate about Front-end Development and currently learning React. I am also expanding my knowledge into Back-end development with the goal of becoming a Full Stack Developer.
+A dedicated Software Engineer with a strong 4-year background in IT Infrastructure, Automation, and Systems Management. I bridge enterprise infrastructure with full-stack development to build secure, scalable applications, automate workflows, and translate complex business logic into technical solutions.
 
-🌱 I’m currently improving my skills in HTML, CSS, and JavaScript, with a strong focus on React to build interactive web applications.
+---
 
-💞️ I’m not actively looking for collaborations, but feel free to connect if you want to chat about web development, React, or tech in general.
+### 🔍 About Me
+- 🎓 **Education:** Pursuing a Bachelor of Engineering in Computer Engineering and Artificial Intelligence at UTCC (Expected 2028)
+- 🏢 **Current Role:** IT Automation Specialist at G-Able (Siam Piwat Contract)
+- 💡 **Passionate About:** Building scalable web applications, automating repetitive enterprise tasks (CI/CD & Scripting), and AI-Assisted Development.
+- 🌱 **Focus:** Deepening my expertise in enterprise Full-Stack applications (Next.js, .NET 8) and robust DevOps workflows.
 
-📫 How to reach me:
+---
 
-Email: intouch.crp@gmail.com
+### 💻 Tech Stack & Tools
 
-🚀 Tech Stack
-Frontend: HTML, CSS, JavaScript, React.js, Vite, Bootstrap, Tailwind CSS, Next.js (Basic)
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
+| **Backend** | Node.js (Express), C# (.NET 8, ASP.NET Core), Python (FastAPI, PySpark) |
+| **Database & ORM** | PostgreSQL (Supabase), SQL Server, MySQL, SQLite, MongoDB, Redis, Prisma ORM |
+| **Cloud & DevOps** | AWS (IAM, EC2), Docker, Linux Server, GitHub Actions (CI/CD), Nginx, Vercel, Render |
+| **Automation & Net** | PowerShell, Bash, n8n, Microsoft Power Automate, VLANs, VPN |
+| **Tools & Analytics** | Git, Postman, Figma, Jira (Agile/Scrum), Power BI (Advanced Excel/VBA) |
+| **AI-Assisted Dev** | Cursor, Claude, GitHub Copilot |
 
-Backend: PHP, Node.js (Basic), Python (Basic)
+---
 
-Database: MSSQL, MySQL, MongoDB (Basic), PostgreSQL (Basic)
+### 📈 Key Achievements
+- ⚡ **Process Automation:** Developed data automation solutions that cut data processing time by 50% and accelerated system provisioning by 40%.
+- 📊 **Data-Driven Insights:** Redesigned system data tracking and built interactive Power BI dashboards, boosting reporting accuracy to 80%.
+- 🛠️ **Infrastructure Management:** Maintained core enterprise servers using VMware with a proven track record of maintaining high system uptime.
 
-Tools: Git, Postman
+---
 
-📂 My Projects
-Here are some of the projects I've worked on:
+### 🔗 Let's Connect
+- 📧 **Email:** [intouch.crp@gmail.com](mailto:intouch.crp@gmail.com)
+- 💼 **LinkedIn:** [Intouch Charoenphon](https://www.linkedin.com/in/intouch-charoenphon-a89b21207/)
+- 📍 **Location:** Bangna, Bangkok, Thailand
 
-PetShop Ng: A project for creating an online pet store using Angular.
+---
 
-📚 What I’m Learning
-🖥️ Deepening my knowledge of React.js for building dynamic web applications.
-
-🛠️ Exploring Backend Development with Node.js and Express.js.
-
-🗃️ Learning to work with databases such as MongoDB and PostgreSQL.
-
-🔗 Let's Connect
-LinkedIn: Intouch Charoenphon (https://www.linkedin.com/in/intouch-charoenphon-a89b21207/)
-
-"The only way to do great work is to love what you do." - Steve Jobs
+> "The only way to do great work is to love what you do." - Steve Jobs
